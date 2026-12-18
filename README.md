@@ -7,12 +7,14 @@ A static public reading edition of a case record: the 2026 sex-offence indictmen
 ## What is here
 
 - `index.html` — overview, docket, five threads, money flow, public reversal and report entry points.
-- `timeline.html` — 44 events, filterable by five narrative threads plus context, with source chips and report section links.
-- `evidence.html` — 30 sources, grades, what each establishes and the report sections it corroborates. A right-hand drawer opens the full evidence note.
-- `map.html` — the red-thread proof map with clickable nodes, 26 proof links and the key-person list.
+- `timeline.html` — pan-and-zoom three-rail canvas: the complainant, the money and the lab, and the state and the public share one time X axis. 44 events; minimap and year jumps.
+- `timeline-list.html` — the accessible list view with the six thread filters, search, source chips and report links.
+- `evidence.html` — 30 sources, grades, what each establishes and the report sections it corroborates. Every source has a direct Google Drive file link.
+- `stringboard.html` — all 30 proof documents pinned to five report clusters with red threads to the subject; pan-and-zoom canvas.
+- `map.html` — the red-thread person map with clickable nodes, 26 proof links and the key-person list.
 - `report.html` — the 25-page public edition embedded with a section rail.
-- `method.html` — acquisition, grades, withholding and limits.
-- `report.pdf` — the public report. The complainant is N.Y.; the raw sex-case and court-file evidence and its local paths are withheld.
+- `method.html` — acquisition, grades, the Drive archive and limits.
+- `report.pdf` — the public report. The complainant is N.Y.; the unredacted source files are linked from the evidence page and the stringboard.
 - `map.png` / `map.pdf` — the public proof map.
 - `assets/data.json` — machine-readable site data.
 - `fonts/` — self-hosted OFL fonts and licences.
@@ -23,7 +25,7 @@ Published from the `main` branch at the repository root through GitHub Pages. No
 
 ## Privacy
 
-The public edition withholds the complainant's name, image and contact details. It does not link the raw indictment, defence filings, party compilations, DM screenshots, passport or phone material. The report uses source IDs and report-section links; public links are limited to reporting, self-published party statements, public posts and institutional pages.
+The public report refers to the complainant as N.Y. and withholds her name, image and contact details. The site links all 30 unredacted source files on Google Drive, including the indictment, defence filings, DM screenshots, passport/phone material and party compilations. The repository itself does not host those raw files; the links open the public Drive archive. The Drive files can identify the complainant.
 
 ## Design
 

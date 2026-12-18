@@ -821,9 +821,21 @@ window.CASE_DATA = {
       "kind": "Google Doc / self-published case file",
       "grade": "PARTY",
       "use": "Andrew’s principal public account: grant transfer, lab conditions, report and termination. Self-serving; not independent proof.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit",
+      "threads": [
+        "labor",
+        "legal",
+        "money"
+      ],
+      "sections": [
+        "money",
+        "labor",
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit",
+      "driveLabel": "Google Doc",
       "availability": "Self-published case file"
     },
     {
@@ -833,9 +845,17 @@ window.CASE_DATA = {
       "kind": "Plain-text statement / emergency note",
       "grade": "PARTY",
       "use": "His chronology of the 2025 police reports, exit ban, seizure, warrant hearing and fear of arrest. A party statement.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://drive.google.com/file/d/1xAT_9ypb9ufO7QOyAXefev-eCPguS0Rk/view",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1xAT_9ypb9ufO7QOyAXefev-eCPguS0Rk/view",
+      "driveLabel": "Google Drive",
       "availability": "Party statement"
     },
     {
@@ -849,7 +869,8 @@ window.CASE_DATA = {
         "legal"
       ],
       "sections": [],
-      "publicUrl": "https://drive.google.com/file/d/1I_22BUGQAo2tLALnmhEuMQtm6PhJ4Ore/view",
+      "driveUrl": "https://drive.google.com/file/d/1I_22BUGQAo2tLALnmhEuMQtm6PhJ4Ore/view",
+      "driveLabel": "Google Drive",
       "availability": "Party statement"
     },
     {
@@ -859,9 +880,19 @@ window.CASE_DATA = {
       "kind": "Official criminal indictment (16 pp.)",
       "grade": "OFFICIAL CHARGE",
       "use": "The operative charging document: 19 charged acts of statutory rape and child-welfare sexual abuse, one later child-welfare count, two sexual-exploitation-material counts, stalking, threats, defamation. Still allegations.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal",
+        "sex"
+      ],
+      "sections": [
+        "sex",
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1n5Dif05Jch0a8gprsEJ2vC5O0NJbrmEc/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     },
     {
@@ -871,9 +902,17 @@ window.CASE_DATA = {
       "kind": "Defence brief, 2026고합257",
       "grade": "DEFENCE",
       "use": "Defence account of alleged investigative and prosecutorial misconduct; articulates the mistake-of-law and retaliation arguments. Advocacy, including when it describes facts.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "sex"
+      ],
+      "sections": [
+        "sex",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1_ordTJrvIZoWjbxcUo2pSVRFNyNqptNg/view",
+      "driveLabel": "Google Drive",
       "availability": "Defence filing"
     },
     {
@@ -886,8 +925,11 @@ window.CASE_DATA = {
       "threads": [
         "sex"
       ],
-      "sections": [],
-      "publicUrl": "",
+      "sections": [
+        "people"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1TGcGuMHMKWFlr6UxgGVjKlQPlAZirPQ5/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     },
     {
@@ -901,8 +943,12 @@ window.CASE_DATA = {
         "legal",
         "sex"
       ],
-      "sections": [],
-      "publicUrl": "",
+      "sections": [
+        "timeline",
+        "people"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1VWqft2pslO6k7E8m-U3iAkdWQ-qJxb6F/view",
+      "driveLabel": "Google Drive",
       "availability": "Defence review"
     },
     {
@@ -916,7 +962,8 @@ window.CASE_DATA = {
         "legal"
       ],
       "sections": [],
-      "publicUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1dKJcvpgRDs4hA--W4HM7QWv_tOeE35g4/view",
+      "driveLabel": "Google Drive",
       "availability": "Defence source index"
     },
     {
@@ -926,9 +973,16 @@ window.CASE_DATA = {
       "kind": "Official indictment (4 pp.)",
       "grade": "OFFICIAL CHARGE",
       "use": "KakaoTalk-based criminal defamation prosecution of Andrew; victim named as Lee.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1SkJ6JL-qxnZl_wGeOywv2VaylxVSIVc8/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     },
     {
@@ -938,9 +992,16 @@ window.CASE_DATA = {
       "kind": "Official indictment (7 pp.)",
       "grade": "OFFICIAL CHARGE",
       "use": "X-post-based criminal defamation; summary indictment seeking a KRW 5 million fine.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1f8p4YdKiZdutURJnbALD3RqSOgWd6Xuh/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     },
     {
@@ -950,9 +1011,15 @@ window.CASE_DATA = {
       "kind": "Defence filing",
       "grade": "DEFENCE",
       "use": "Latest defence submission in the collection; requests dismissal under amended Criminal Procedure Act art. 327.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "sex"
+      ],
+      "sections": [
+        "sex",
+        "timeline"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1W1Gdd32Ax3d35ihCYzHTo5gVrRPopnaa/view",
+      "driveLabel": "Google Drive",
       "availability": "Defence filing"
     },
     {
@@ -963,10 +1030,14 @@ window.CASE_DATA = {
       "grade": "DEFENCE",
       "use": "Defence challenge to Count 3 and the investigation of the photo materials.",
       "threads": [
-        "legal"
+        "legal",
+        "sex"
       ],
-      "sections": [],
-      "publicUrl": "",
+      "sections": [
+        "timeline"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1NQaK0kluQbH8Hk0ELD9bPdKO7RgeFmgA/view",
+      "driveLabel": "Google Drive",
       "availability": "Defence filing"
     },
     {
@@ -976,9 +1047,15 @@ window.CASE_DATA = {
       "kind": "X post + indictment images",
       "grade": "PUBLIC PARTY",
       "use": "Andrew’s public framing of the defamation prosecution, attaching the 31 Oct 2025 indictment.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://x.com/airkatakana/status/2082554329425494454",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline"
+      ],
+      "driveUrl": "https://x.com/airkatakana/status/2082554329425494454",
+      "driveLabel": "Google Drive",
       "availability": "Public post"
     },
     {
@@ -988,9 +1065,15 @@ window.CASE_DATA = {
       "kind": "X post + three Drive links",
       "grade": "PUBLIC PARTY",
       "use": "The viral scheduled post. Proves the post exists; does not prove arrest, detention or death.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://x.com/airkatakana/status/2133668565764956174",
+      "threads": [
+        "public"
+      ],
+      "sections": [
+        "timeline",
+        "claims"
+      ],
+      "driveUrl": "https://x.com/airkatakana/status/2133668565764956174",
+      "driveLabel": "Google Drive",
       "availability": "Public post"
     },
     {
@@ -1000,9 +1083,17 @@ window.CASE_DATA = {
       "kind": "X post + seven images",
       "grade": "PUBLIC POST / UNTESTED ATTRIBUTION",
       "use": "The DM screenshots. Wording matches the indictment’s message schedule; authorship is challenged by the defence.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "sex"
+      ],
+      "sections": [
+        "sex",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://x.com/napmaxxing/status/2133797493062164751",
+      "driveLabel": "Google Drive",
       "availability": "Public post"
     },
     {
@@ -1012,9 +1103,17 @@ window.CASE_DATA = {
       "kind": "Printed Gmail PDF",
       "grade": "UNVERIFIED",
       "use": "Claims Lee bribed the KAIST audit, police and president; claims the defamation accusation was fabricated. No headers or forensic authentication.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1q8b6xmSd-Lot2p-I__IcbN2eAqUKsK7W/view",
+      "driveLabel": "Google Drive",
       "availability": "Unverified email"
     },
     {
@@ -1024,9 +1123,17 @@ window.CASE_DATA = {
       "kind": "Korean news report",
       "grade": "MEDIA",
       "use": "Describes the May 2024 complaint, multiple women, an alleged minor, the KAIST termination and additional complaints.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://www.newsis.com/view/NISX20240529_0002752964",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://www.newsis.com/view/NISX20240529_0002752964",
+      "driveLabel": "Google Drive",
       "availability": "News report"
     },
     {
@@ -1036,9 +1143,19 @@ window.CASE_DATA = {
       "kind": "Korean news report",
       "grade": "MEDIA",
       "use": "Detailed KAIST/Lee rebuttals and the audit/labor findings; also the £15,765.39 typo variant.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://www.ekn.kr/web/view.php?key=20240526025543819",
+      "threads": [
+        "labor",
+        "money"
+      ],
+      "sections": [
+        "money",
+        "labor",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://www.ekn.kr/web/view.php?key=20240526025543819",
+      "driveLabel": "Google Drive",
       "availability": "News report"
     },
     {
@@ -1048,9 +1165,19 @@ window.CASE_DATA = {
       "kind": "Substack investigative/opinion article",
       "grade": "MEDIA / CRITIC",
       "use": "Early public account of the sex-offence allegations, the KAIST dispute and the journalist-harassment accusations; adversarial to Andrew.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://mitsuwo.substack.com/p/university-of-tokyo-researcher-harasses",
+      "threads": [
+        "labor",
+        "legal"
+      ],
+      "sections": [
+        "labor",
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://mitsuwo.substack.com/p/university-of-tokyo-researcher-harasses",
+      "driveLabel": "Google Drive",
       "availability": "Public article"
     },
     {
@@ -1060,9 +1187,19 @@ window.CASE_DATA = {
       "kind": "Institutional webpage",
       "grade": "INSTITUTIONAL",
       "use": "Shows he is still listed as Project Researcher at the cutoff.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://weblab.t.u-tokyo.ac.jp/en/member/gambardella-andrew/",
+      "threads": [
+        "labor",
+        "legal"
+      ],
+      "sections": [
+        "labor",
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://weblab.t.u-tokyo.ac.jp/en/member/gambardella-andrew/",
+      "driveLabel": "Google Drive",
       "availability": "Institutional page"
     },
     {
@@ -1075,8 +1212,12 @@ window.CASE_DATA = {
       "threads": [
         "context"
       ],
-      "sections": [],
-      "publicUrl": "https://atgambardella.github.io/assets/Gambardella_CV_May2025.pdf",
+      "sections": [
+        "timeline",
+        "people"
+      ],
+      "driveUrl": "https://atgambardella.github.io/assets/Gambardella_CV_May2025.pdf",
+      "driveLabel": "Google Drive",
       "availability": "Public profile"
     },
     {
@@ -1086,9 +1227,19 @@ window.CASE_DATA = {
       "kind": "Party evidence compilation",
       "grade": "PARTY EVIDENCE",
       "use": "Chronology of the project, the “bank account for paperwork” message, Guillermo’s non-participation and the £15,775.39 transfer to Lee’s wife.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "labor",
+        "money"
+      ],
+      "sections": [
+        "money",
+        "labor",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1kotzcPmmq0-v0O7j7D3_95N1cM0HfUt9/view",
+      "driveLabel": "Google Drive",
       "availability": "Party compilation"
     },
     {
@@ -1098,9 +1249,15 @@ window.CASE_DATA = {
       "kind": "Compilation / translations",
       "grade": "PARTY / COMPILATION",
       "use": "Background compilation around the KAIST audit, human-rights and media allegations; scanned, mostly not text-searchable.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "labor"
+      ],
+      "sections": [
+        "labor",
+        "timeline"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1P6_R8RmYiT6vpInCd0FZMfsd3hfxe0-D/view",
+      "driveLabel": "Google Drive",
       "availability": "Party compilation"
     },
     {
@@ -1110,9 +1267,17 @@ window.CASE_DATA = {
       "kind": "Criminal complaint / party filing",
       "grade": "PARTY",
       "use": "Alleges the May 2024 e-People report was a false accusation by Lee/John Doe and had been dismissed as 2024불기10758. Characterizes the dismissal; not the dismissal order itself.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "legal",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1--vw8CSI6j6Y5ydGeTl2blj1JwggfFa5/view",
+      "driveLabel": "Google Drive",
       "availability": "Party filing"
     },
     {
@@ -1122,9 +1287,15 @@ window.CASE_DATA = {
       "kind": "Police disposition notice",
       "grade": "OFFICIAL",
       "use": "A separate forced-molestation accusation against Andrew was closed for insufficient evidence in 2023. Not a conviction or an acquittal on the merits.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "timeline",
+        "people"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1V5Ty6WVwckqXqrkhlVdGe0En5o7CxABF/view",
+      "driveLabel": "Google Drive",
       "availability": "Police disposition"
     },
     {
@@ -1134,9 +1305,17 @@ window.CASE_DATA = {
       "kind": "Platform-generated summary",
       "grade": "PLATFORM SUMMARY",
       "use": "Evidence of the public narrative and platform framing, not an independent factual source.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://x.com/i/trending/2133773001225093609",
+      "threads": [
+        "public"
+      ],
+      "sections": [
+        "public",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://x.com/i/trending/2133773001225093609",
+      "driveLabel": "Google Drive",
       "availability": "Platform summary"
     },
     {
@@ -1146,9 +1325,15 @@ window.CASE_DATA = {
       "kind": "News article",
       "grade": "MEDIA",
       "use": "Summarizes the viral event and repeats KAIST/Lee denials. Secondary; includes an unconfirmed claim about the trigger mechanism.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "https://www.indiatimes.com/trending/who-is-andrew-gambardella-postdoctoral-researcher-accuses-kaist-professor-jinjon-lee-of-human-rights-violations-dead-mans-switch-sparks-frenzy/articleshow/136838591.html",
+      "threads": [
+        "public"
+      ],
+      "sections": [
+        "public",
+        "timeline"
+      ],
+      "driveUrl": "https://www.indiatimes.com/trending/who-is-andrew-gambardella-postdoctoral-researcher-accuses-kaist-professor-jinjon-lee-of-human-rights-violations-dead-mans-switch-sparks-frenzy/articleshow/136838591.html",
+      "driveLabel": "Google Drive",
       "availability": "News report"
     },
     {
@@ -1162,7 +1347,8 @@ window.CASE_DATA = {
         "public"
       ],
       "sections": [],
-      "publicUrl": "https://www.news9live.com/viral-news/dead-mans-switch-explained-andrew-gambardella-air-katakana-viral-x-post-3034263",
+      "driveUrl": "https://www.news9live.com/viral-news/dead-mans-switch-explained-andrew-gambardella-air-katakana-viral-x-post-3034263",
+      "driveLabel": "Google Drive",
       "availability": "News report"
     },
     {
@@ -1172,9 +1358,17 @@ window.CASE_DATA = {
       "kind": "Supreme Court judgment (2 pp.)",
       "grade": "OFFICIAL",
       "use": "Final dismissal of Andrew’s appeal against the Seoul High Court’s 5 June 2026 judgment in the unfair-dismissal case. The labor case is final against him.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "labor"
+      ],
+      "sections": [
+        "labor",
+        "timeline",
+        "people",
+        "claims"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1CD4RhiPW5KADyRGsn7VD5KPfOMQsdvDY/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     },
     {
@@ -1184,9 +1378,14 @@ window.CASE_DATA = {
       "kind": "Administrative court decision",
       "grade": "OFFICIAL",
       "use": "The court refused to suspend the Ministry of Justice’s 20 August 2026 departure-ban extension. It found no irreparable harm and a public-interest risk in suspension.",
-      "threads": [],
-      "sections": [],
-      "publicUrl": "",
+      "threads": [
+        "legal"
+      ],
+      "sections": [
+        "timeline"
+      ],
+      "driveUrl": "https://drive.google.com/file/d/1t7anDd5RpWcCTRQblAfyhC5PVe_tYKRE/view",
+      "driveLabel": "Google Drive",
       "availability": "Court record"
     }
   ],
@@ -2095,5 +2294,17 @@ window.CASE_DATA = {
     "notRetrieved": 46,
     "driveObjects": 1982
   },
-  "reportUrl": "report.pdf"
+  "reportUrl": "report.pdf",
+  "folders": [
+    {
+      "id": "help-me",
+      "label": "help me",
+      "url": "https://drive.google.com/drive/folders/1dgm4pnK2iTZ2Xui4gzg61sSYj4ktS5__"
+    },
+    {
+      "id": "korea",
+      "label": "my_korea_experience",
+      "url": "https://drive.google.com/drive/folders/1iIPWZBfqB4mI4UWUDdWKTmVVzQAVYCsy"
+    }
+  ]
 };

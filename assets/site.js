@@ -6,6 +6,7 @@
   const sources = new Map((DATA.sources || []).map(s => [s.code, s]));
   const sections = new Map((DATA.sections || []).map(s => [s.id, s]));
   const nodes = new Map((DATA.nodes || []).map(n => [n.id, n]));
+  const eventIndex = new Map((DATA.events || []).map(e => [e.id, e]));
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const esc = (value) => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -107,9 +108,9 @@
     window.openSource = function openSource(code) {
       const s = sources.get(code);
       if (!s) return;
-      const publicLink = s.publicUrl
-        ? `<a class="drawer-link" target="_blank" rel="noopener" href="${esc(s.publicUrl)}">Open public source ↗</a>`
-        : `<p class="section-note">Original source withheld from this public edition. The report cites and quotes it; the private archive is not linked here.</p>`;
+      const driveLink = s.driveUrl
+        ? `<a class="drawer-link" target="_blank" rel="noopener" href="${esc(s.driveUrl)}">Open ${esc(s.driveLabel || 'Google Drive')} file ↗</a>`
+        : `<p class="section-note">No Drive file is linked for this source.</p>`;
       const html = `
         <div class="drawer-section">
           <span class="drawer-label">${esc(s.grade)} · ${esc(s.availability || 'Source')}</span>
@@ -128,7 +129,7 @@
         <div class="drawer-section">
           <span class="drawer-label">Availability</span>
           <p class="section-note">${esc(s.availability || 'Source')}.</p>
-          ${publicLink}
+          ${driveLink}
         </div>`;
       showDrawer(`Evidence · ${s.code}`, esc(`Source ${s.code}`), html);
     };
@@ -157,6 +158,33 @@
       showDrawer('Case board node', esc(n.label), html);
     };
 
+    window.openEvent = function openEvent(id) {
+      const e = eventIndex.get(id);
+      if (!e) return;
+      const chips = (e.sources || []).map(code => `<button class="chip" type="button" data-source="${esc(code)}">${esc(code)}</button>`).join('');
+      const sec = sections.get(e.section);
+      const thread = (DATA.threads || []).find(t => t.id === e.thread);
+      const report = sec ? `<a class="drawer-link" target="_blank" rel="noopener" href="report.pdf#page=${sec.page}">Read report section ${esc(sec.label.split(' ')[0])} ↗</a>` : '';
+      const html = `
+        <div class="drawer-section">
+          <span class="drawer-label">${esc(thread ? thread.label : e.thread)} · ${esc(e.grade)}</span>
+          <div class="drawer-title">${esc(e.title)}</div>
+          <div class="drawer-sub">${esc(e.display)}</div>
+        </div>
+        <div class="drawer-section">
+          <span class="drawer-label">What happened</span>
+          <p>${esc(e.event)}</p>
+          ${e.note ? `<p class="section-note">${esc(e.note)}</p>` : ''}
+        </div>
+        <div class="drawer-section">
+          <span class="drawer-label">Evidence</span>
+          <div class="chips">${chips}</div>
+          <p class="section-note" style="margin-top:12px">Open a source for its grade, what it establishes, the report sections it corroborates and its Google Drive file.</p>
+          ${report}
+        </div>`;
+      showDrawer('Timeline event', esc(`Event ${e.id}`), html);
+    };
+
     // Delegate every source chip/row, including chips inside the drawer.
     document.addEventListener('click', (event) => {
       const sourceTrigger = event.target.closest('[data-source]');
@@ -168,6 +196,11 @@
       if (nodeTrigger) {
         event.preventDefault();
         window.openNode(nodeTrigger.getAttribute('data-node'));
+      }
+      const eventTrigger = event.target.closest('[data-event]');
+      if (eventTrigger) {
+        event.preventDefault();
+        window.openEvent(eventTrigger.getAttribute('data-event'));
       }
     });
   }
@@ -306,7 +339,7 @@
     }
   }
 
-  // ── Table labels for screen readers (small nicety) ────────────────────
+  // Table captions for screen readers.
   $$('table').forEach(table => {
     if (!table.caption) {
       const caption = document.createElement('caption');

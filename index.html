@@ -23,8 +23,10 @@
 <link rel="preload" href="fonts/libre-caslon-display-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/public-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/canvases.css">
 <script defer src="assets/data.js"></script>
 <script defer src="assets/site.js"></script>
+<script defer src="assets/canvases.js"></script>
 </head>
 <body data-page="home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -35,7 +37,7 @@
       <span class="brand-text"><strong>The Gambardella File</strong><small>Public evidence edition</small></span>
     </a>
     <nav class="site-nav" aria-label="Primary">
-      <a href="index.html" aria-current="page">Overview</a><a href="timeline.html">Timeline</a><a href="evidence.html">Evidence</a><a href="map.html">Proof map</a><a href="report.html">Report</a><a href="method.html">Method</a>
+      <a href="index.html" aria-current="page"><span class="nav-long">Overview</span><span class="nav-short">Overview</span></a><a href="timeline.html"><span class="nav-long">Timeline</span><span class="nav-short">Timeline</span></a><a href="evidence.html"><span class="nav-long">Evidence</span><span class="nav-short">Evidence</span></a><a href="stringboard.html"><span class="nav-long">Stringboard</span><span class="nav-short">Board</span></a><a href="map.html"><span class="nav-long">Proof map</span><span class="nav-short">Map</span></a><a href="report.html"><span class="nav-long">Report</span><span class="nav-short">Report</span></a><a href="method.html"><span class="nav-long">Method</span><span class="nav-short">Method</span></a>
     </nav>
   </div>
 </header>
@@ -51,7 +53,7 @@
         <a class="btn btn-primary" href="report.html">Read the 25-page report</a>
         <a class="btn" href="timeline.html">Follow the timeline</a>
       </div>
-      <p class="hero-note">The complainant is referred to as N.Y. Her name, image and contact details are withheld. The raw evidence archive is not linked from this public edition.</p>
+      <p class="hero-note">The report refers to the complainant as N.Y. The raw source files are public on Google Drive; they may identify her. The Evidence page opens every file.</p>
     </div>
     <aside class="docket reveal reveal-2" aria-label="Case status">
       <div class="docket-stamp">Public evidence edition · 18 December 2026</div>
@@ -194,8 +196,9 @@
         <div class="section-cta">
           <a class="btn btn-primary" href="report.html">Open the report</a>
           <a class="btn" href="report.pdf" target="_blank" rel="noopener">Download PDF</a>
+          <a class="btn" href="evidence.html">Open the Drive archive</a>
         </div>
-        <p class="section-note" style="margin-top:18px">Public edition: complainant anonymized, raw evidence files withheld, source register retained.</p>
+        <p class="section-note" style="margin-top:18px">The report uses N.Y.; the Evidence page links all 30 unredacted source files on Google Drive.</p>
       </div>
       <div><div class="report-index report-columns"><a href="report.html?section=sex"><span class="num">03</span><span class="label">The 2026 sex case</span><span class="page">p. 4</span></a><a href="report.html?section=money"><span class="num">04</span><span class="label">The government money</span><span class="page">p. 6</span></a><a href="report.html?section=labor"><span class="num">05</span><span class="label">The lab and the courts</span><span class="page">p. 8</span></a><a href="report.html?section=people"><span class="num">09</span><span class="label">Key persons</span><span class="page">p. 16</span></a><a href="report.html?section=claims"><span class="num">10</span><span class="label">What the record proves</span><span class="page">p. 19</span></a><a href="report.html?section=method"><span class="num">13</span><span class="label">Method &amp; limits</span><span class="page">p. 25</span></a></div></div>
     </div>
@@ -205,8 +208,9 @@
 <section class="section" style="padding-top:0">
   <div class="shell">
     <div class="crosslinks">
-      <a class="crosslink" href="timeline.html"><strong>Timeline</strong><span>44 events · filter by thread</span></a>
-      <a class="crosslink" href="evidence.html"><strong>Evidence</strong><span>30 sources · section-by-section</span></a>
+      <a class="crosslink" href="timeline.html"><strong>Timeline</strong><span>44 events · three rails</span></a>
+      <a class="crosslink" href="evidence.html"><strong>Evidence</strong><span>30 sources · Drive files</span></a>
+      <a class="crosslink" href="stringboard.html"><strong>Stringboard</strong><span>30 documents · red threads</span></a>
       <a class="crosslink" href="map.html"><strong>Proof map</strong><span>26 links · 14 nodes · 21 people</span></a>
     </div>
   </div>
@@ -224,13 +228,14 @@
         <a href="report.html">Report</a>
         <a href="timeline.html">Timeline</a>
         <a href="evidence.html">Evidence</a>
+        <a href="stringboard.html">Stringboard</a>
         <a href="map.html">Proof map</a>
         <a href="method.html">Method</a>
         <a href="https://github.com/oldpengwin/gambardella-file" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>Public edition · 18 Dec 2026 · complainant anonymized · originals withheld.</span>
+      <span>Public edition · 18 Dec 2026 · report anonymized · Drive files linked.</span>
       <span>Not legal advice. No tracking. <a href="fonts/licences.html">Font licences</a>.</span>
     </div>
   </div>
