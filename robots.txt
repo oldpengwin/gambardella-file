@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oldpengwin.github.io/gambardella-file/sitemap.xml

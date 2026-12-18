@@ -1,0 +1,67 @@
+[
+  {
+    "id": "bottom-line",
+    "label": "01 Bottom line",
+    "page": 2
+  },
+  {
+    "id": "scope",
+    "label": "02 Scope, evidence and limits",
+    "page": 4
+  },
+  {
+    "id": "sex",
+    "label": "03 The 14-year-old and the 2026 sex case",
+    "page": 4
+  },
+  {
+    "id": "money",
+    "label": "04 The Korean government money and the ghost participant",
+    "page": 6
+  },
+  {
+    "id": "labor",
+    "label": "05 The lab, the contract and the institution",
+    "page": 8
+  },
+  {
+    "id": "legal",
+    "label": "06 Retaliation, prosecution and the legal war",
+    "page": 9
+  },
+  {
+    "id": "public",
+    "label": "07 The dead-man switch and the public reversal",
+    "page": 11
+  },
+  {
+    "id": "timeline",
+    "label": "08 The two calendars: full timeline",
+    "page": 12
+  },
+  {
+    "id": "people",
+    "label": "09 Key persons",
+    "page": 16
+  },
+  {
+    "id": "claims",
+    "label": "10 What the record proves",
+    "page": 19
+  },
+  {
+    "id": "map",
+    "label": "11 The red-thread proof map",
+    "page": 21
+  },
+  {
+    "id": "sources",
+    "label": "12 Source register",
+    "page": 22
+  },
+  {
+    "id": "method",
+    "label": "13 Method, acquisition and limits",
+    "page": 25
+  }
+]
