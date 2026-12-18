@@ -16,14 +16,20 @@
     const minimap = $('.minimap', root);
     const minimapView = minimap ? $('.minimap-view', minimap) : null;
     const focusNote = $('#canvas-focus', root);
+    const zoomLabel = $('[data-zoom-label]', root);
     let scale = parseFloat(root.dataset.initialScale) || 1;
     let panX = 0;
     let panY = 0;
     let dragging = false;
+    let pending = false;
+    let activePointer = null;
     let dragStartX = 0;
     let dragStartY = 0;
     let panStartX = 0;
     let panStartY = 0;
+    let moved = false;
+    let suppressClick = false;
+    let suppressTimer = null;
 
     const fitScale = () => Math.min(viewport.clientWidth / worldW, viewport.clientHeight / worldH);
     const minScale = () => Math.max(0.16, fitScale() * 0.8);
@@ -57,6 +63,7 @@
       clampPan();
       world.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
       updateMinimap();
+      if (zoomLabel) zoomLabel.textContent = `${Math.round(scale * 100)}%`;
     }
 
     function centerOn(wx, wy, nextScale) {
@@ -107,7 +114,7 @@
       if (idx === undefined) return;
       const lane = root.querySelector(`.canvas-lane[data-lane="${idx}"]`);
       if (!lane) return;
-      centerOn(parseFloat(lane.dataset.focusX) || 4700, lane.offsetTop + lane.offsetHeight / 2, 0.8);
+      centerOn(parseFloat(lane.dataset.laneFocusX) || 4700, lane.offsetTop + lane.offsetHeight / 2, 0.8);
       if (focusNote) {
         const meta = (DATA.threads || []).find(t => t.id === thread);
         focusNote.textContent = `Focused: ${meta ? meta.label : thread} · `;
@@ -118,46 +125,85 @@
       }
     }
 
+    function beginDrag(event) {
+      dragging = true;
+      pending = false;
+      viewport.classList.add('is-panning');
+      try { viewport.setPointerCapture(event.pointerId); } catch (_) {}
+      event.preventDefault();
+    }
+
     viewport.addEventListener('pointerdown', (event) => {
       if (event.button !== 0 && event.pointerType === 'mouse') return;
-      if (event.target.closest('a,button')) return;
-      dragging = true;
+      if (activePointer !== null) return;
+      activePointer = event.pointerId;
+      dragging = false;
+      pending = false;
+      moved = false;
       dragStartX = event.clientX;
       dragStartY = event.clientY;
       panStartX = panX;
       panStartY = panY;
-      viewport.classList.add('is-panning');
-      viewport.setPointerCapture(event.pointerId);
-      event.preventDefault();
+      const interactive = event.target.closest('a,button');
+      if (interactive) {
+        pending = true;
+      } else {
+        beginDrag(event);
+      }
     });
 
-    viewport.addEventListener('pointermove', (event) => {
+    window.addEventListener('pointermove', (event) => {
+      if (event.pointerId !== activePointer) return;
+      const distance = Math.hypot(event.clientX - dragStartX, event.clientY - dragStartY);
+      if (pending && distance > 4) {
+        beginDrag(event);
+        moved = true;
+      }
       if (!dragging) return;
+      if (distance > 4) moved = true;
       panX = panStartX + (event.clientX - dragStartX);
       panY = panStartY + (event.clientY - dragStartY);
       apply();
+      if (moved) {
+        suppressClick = true;
+        clearTimeout(suppressTimer);
+        suppressTimer = setTimeout(() => { suppressClick = false; }, 120);
+      }
     });
 
     const stop = (event) => {
-      if (!dragging) return;
-      dragging = false;
-      viewport.classList.remove('is-panning');
-      if (event.pointerId !== undefined) {
-        try { viewport.releasePointerCapture(event.pointerId); } catch (_) {}
+      if (event.pointerId !== activePointer) return;
+      if (dragging && moved) {
+        suppressClick = true;
+        clearTimeout(suppressTimer);
+        suppressTimer = setTimeout(() => { suppressClick = false; }, 120);
       }
+      dragging = false;
+      pending = false;
+      activePointer = null;
+      viewport.classList.remove('is-panning');
+      try { viewport.releasePointerCapture(event.pointerId); } catch (_) {}
     };
-    viewport.addEventListener('pointerup', stop);
-    viewport.addEventListener('pointercancel', stop);
+    window.addEventListener('pointerup', stop);
+    window.addEventListener('pointercancel', stop);
+    viewport.addEventListener('dragstart', (event) => event.preventDefault());
+    viewport.addEventListener('click', (event) => {
+      if (!suppressClick) return;
+      event.preventDefault();
+      event.stopPropagation();
+      suppressClick = false;
+      clearTimeout(suppressTimer);
+    }, true);
 
     viewport.addEventListener('wheel', (event) => {
       event.preventDefault();
-      if (event.ctrlKey || event.metaKey) {
-        zoomAt(event.clientX, event.clientY, event.deltaY < 0 ? 1.12 : 0.9);
-      } else {
-        panX -= event.deltaX;
-        panY -= event.deltaY;
+      if (event.shiftKey) {
+        panX -= event.deltaY;
         apply();
+        return;
       }
+      const factor = clamp(Math.exp(-event.deltaY * (event.deltaMode === 1 ? 0.02 : 0.001)), 0.85, 1.18);
+      zoomAt(event.clientX, event.clientY, factor);
     }, { passive: false });
 
     viewport.addEventListener('keydown', (event) => {

@@ -7,7 +7,7 @@ A static public reading edition of a case record: the 2026 sex-offence indictmen
 ## What is here
 
 - `index.html` — overview, docket, five threads, money flow, public reversal and report entry points.
-- `timeline.html` — pan-and-zoom three-rail canvas: the complainant, the money and the lab, and the state and the public share one time X axis. 44 events; minimap and year jumps.
+- `timeline.html` — pan-and-zoom three-rail canvas: the complainant, the money and the lab, and the state and the public share one time X axis. 44 events; scroll-wheel zoom, drag from anywhere, minimap and year jumps.
 - `timeline-list.html` — the accessible list view with the six thread filters, search, source chips and report links.
 - `evidence.html` — 30 sources, grades, what each establishes and the report sections it corroborates. Every source has a direct Google Drive file link.
 - `stringboard.html` — all 30 proof documents pinned to five report clusters with red threads to the subject; pan-and-zoom canvas.
@@ -29,4 +29,4 @@ The public report refers to the complainant as N.Y. and withholds her name, imag
 
 ## Design
 
-The reading surface extends the report and case-board identity: ink masthead, paper ground, one red thread, Public Sans for the record, Libre Caslon Display for the display voice and Red Hat Mono for evidence labels. Self-hosted; no analytics; no external scripts.
+The reading surface extends the report and case-board identity: ink masthead, paper ground, one red thread, Public Sans 500 for the record, Libre Caslon Text for the display voice and Red Hat Mono for evidence labels. Self-hosted; no analytics; no external scripts.

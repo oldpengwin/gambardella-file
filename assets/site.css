@@ -2,6 +2,8 @@
    Visual system: a court-file reading room. Paper ground, ink masthead,
    red thread as the one signature; Public Sans carries the record. */
 
+@font-face{font-family:"Libre Caslon Text";src:url("../fonts/libre-caslon-text-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url("../fonts/libre-caslon-text-700.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:"Libre Caslon Display";src:url("../fonts/libre-caslon-display-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:"Public Sans";src:url("../fonts/public-sans-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:"Public Sans";src:url("../fonts/public-sans-500.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
@@ -26,7 +28,7 @@
   --green:#2B6A4E;
   --purple:#6A4A9A;
   --context:#565B63;
-  --display:"Libre Caslon Display",Georgia,"Times New Roman",serif;
+  --display:"Libre Caslon Text",Georgia,"Times New Roman",serif;
   --sans:"Public Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --mono:"Red Hat Mono",Consolas,"Courier New",monospace;
   --max:1280px;
@@ -36,7 +38,7 @@
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:92px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;font-weight:500;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 ::selection{background:var(--red);color:#fff}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
@@ -47,6 +49,7 @@ button:disabled{cursor:not-allowed}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 h1,h2,h3,h4,p,ul,ol{margin-top:0}
 h1,h2{font-family:var(--display);font-weight:400;letter-spacing:-.025em;text-wrap:balance}
+.statement,.flow-t,.band blockquote p,.thread-name,.crosslink strong,.footer-title,.person-name{font-weight:400;font-family:var(--display)}
 h2{font-size:clamp(2.2rem,4.2vw,3.5rem);line-height:1.02;margin-bottom:1rem}
 h3{font-size:1.45rem;line-height:1.2;font-weight:600;letter-spacing:-.015em}
 h4{font-size:1rem;line-height:1.35;font-weight:600}

@@ -63,7 +63,7 @@
       scrim.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('body-lock');
       setBackgroundInert(false);
-      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus({ preventScroll: true });
       lastFocus = null;
     }
 
