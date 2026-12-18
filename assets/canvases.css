@@ -8,6 +8,9 @@
 .canvas-btn:hover{background:var(--ink);color:var(--paper-2)}
 .canvas-btn[aria-pressed="true"]{background:var(--ink);color:var(--paper-2)}
 .canvas-btn-small{padding:7px 8px}
+.canvas-legend{display:flex;flex-wrap:wrap;gap:8px 22px;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:8px;font-family:var(--mono);font-size:.75rem;letter-spacing:.03em;color:var(--ink-2)}
+.canvas-legend span{display:inline-flex;align-items:center;gap:8px}
+.canvas-legend i{width:9px;height:9px;background:var(--c);display:block}
 .canvas-window{position:relative;margin-top:6px;border:1px solid var(--ink);background:var(--paper-2);overflow:hidden}
 .canvas-viewport{position:relative;height:min(76vh,880px);overflow:hidden;background:#E7EBE4;touch-action:none;cursor:grab;outline-offset:-3px}
 .canvas-viewport.is-panning{cursor:grabbing}
