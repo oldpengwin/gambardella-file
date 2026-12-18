@@ -12,7 +12,7 @@ A static public reading edition of a case record: the 2026 sex-offence indictmen
 - `map.html` — the red-thread proof map with clickable nodes, 26 proof links and the key-person list.
 - `report.html` — the 25-page public edition embedded with a section rail.
 - `method.html` — acquisition, grades, withholding and limits.
-- `report.pdf` / `report.html` — the public report. The complainant is N.Y.; the raw sex-case and court-file evidence and its local paths are withheld.
+- `report.pdf` — the public report. The complainant is N.Y.; the raw sex-case and court-file evidence and its local paths are withheld.
 - `map.png` / `map.pdf` — the public proof map.
 - `assets/data.json` — machine-readable site data.
 - `fonts/` — self-hosted OFL fonts and licences.
