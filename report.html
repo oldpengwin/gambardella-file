@@ -24,9 +24,11 @@
 <link rel="preload" href="fonts/public-sans-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/canvases.css">
+<link rel="stylesheet" href="assets/assistant.css">
 <script defer src="assets/data.js"></script>
 <script defer src="assets/site.js"></script>
 <script defer src="assets/canvases.js"></script>
+<script defer src="assets/assistant.js"></script>
 </head>
 <body data-page="report">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -105,5 +107,62 @@
   </div>
   <div class="drawer-body"></div>
 </aside>
+<svg class="ask-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+  <circle class="ask-lens" cx="20" cy="20" r="13.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <path class="ask-lens" d="M30.7 30.7 42 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  <path class="ask-bubble" d="M26.5 27.5h12.5a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6.5l-4.5 3.5v-3.5h-1.5a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3Z"/>
+  <circle class="ask-dots" cx="31" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="35" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="39" cy="33.5" r="1.25"/>
+</svg>
+<aside id="ask-panel" class="ask-panel" role="dialog" aria-modal="false" aria-labelledby="ask-title" aria-describedby="ask-desc" aria-hidden="true" inert>
+  <header class="ask-head">
+    <span class="ask-head-mark" aria-hidden="true"><svg class="ask-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+  <circle class="ask-lens" cx="20" cy="20" r="13.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <path class="ask-lens" d="M30.7 30.7 42 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  <path class="ask-bubble" d="M26.5 27.5h12.5a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6.5l-4.5 3.5v-3.5h-1.5a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3Z"/>
+  <circle class="ask-dots" cx="31" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="35" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="39" cy="33.5" r="1.25"/>
+</svg></span>
+    <div class="ask-head-copy">
+      <h2 id="ask-title">Ask the file</h2>
+      <p class="ask-status-line" id="ask-status-line" aria-live="polite">The model starts in the background when the page settles.</p>
+    </div>
+    <button class="ask-close" id="ask-close" type="button" aria-label="Close Ask the file">Close</button>
+  </header>
+  <div class="ask-progress" id="ask-progress" role="progressbar" aria-label="Model download progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span class="ask-progress-fill" id="ask-progress-fill"></span></div>
+  <div class="ask-scroll" id="ask-scroll">
+    <div class="ask-welcome">
+      <p class="ask-lede" id="ask-desc">I read the same record this site does and can point to the exact source, report page or timeline entry.</p>
+      <p class="ask-small">The writing comes from a small local model. It can be wrong; the quoted record and the links under each answer are the check. Not legal advice.</p>
+      <div class="ask-prompts" aria-label="Starting questions">
+        <button class="ask-prompt" type="button" data-ask-question="What is the sex case?">What is the sex case?</button>
+        <button class="ask-prompt" type="button" data-ask-question="What did KAIST find?">What did KAIST find?</button>
+        <button class="ask-prompt" type="button" data-ask-question="What happened to the labour case?">What happened to the labour case?</button>
+        <button class="ask-prompt" type="button" data-ask-question="What does the record prove?">What does the record prove?</button>
+      </div>
+    </div>
+    <div class="ask-thread" id="ask-thread" role="log" aria-live="polite" aria-relevant="additions"></div>
+  </div>
+  <form class="ask-form" id="ask-form">
+    <label class="sr-only" for="ask-input">Ask about the case</label>
+    <textarea class="ask-input" id="ask-input" rows="1" maxlength="600" placeholder="Ask about the case…" autocomplete="off"></textarea>
+    <button class="ask-send" id="ask-send" type="submit">Ask</button>
+  </form>
+  <p class="ask-foot"><strong>Local.</strong> <span id="ask-model-note">SmolLM2 360M</span> · <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct" target="_blank" rel="noopener">model card</a> · questions stay in this tab · not legal advice.</p>
+</aside>
+<button class="ask-fab" id="ask-fab" type="button" aria-label="Open Ask the file" aria-controls="ask-panel" aria-expanded="false" data-status="idle" data-progress="0" title="Ask the file">
+  <svg class="ask-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+  <circle class="ask-lens" cx="20" cy="20" r="13.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <path class="ask-lens" d="M30.7 30.7 42 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  <path class="ask-bubble" d="M26.5 27.5h12.5a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6.5l-4.5 3.5v-3.5h-1.5a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3Z"/>
+  <circle class="ask-dots" cx="31" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="35" cy="33.5" r="1.25"/>
+  <circle class="ask-dots" cx="39" cy="33.5" r="1.25"/>
+</svg>
+  <span class="ask-badge" aria-hidden="true">0%</span>
+  <span class="ask-status" aria-hidden="true"></span>
+</button>
 </body>
 </html>

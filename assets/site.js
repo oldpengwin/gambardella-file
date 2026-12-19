@@ -348,4 +348,16 @@
       table.prepend(caption);
     }
   });
+
+  // Deep links used by Ask the file: /evidence.html?source=S04 and
+  // /timeline.html?event=E14. A page without the relevant drawer simply ignores them.
+  const deepParams = new URLSearchParams(window.location.search);
+  const deepSource = deepParams.get('source');
+  const deepEvent = deepParams.get('event');
+  if (deepSource && typeof window.openSource === 'function') {
+    window.setTimeout(() => window.openSource(deepSource), 40);
+  }
+  if (deepEvent && typeof window.openEvent === 'function') {
+    window.setTimeout(() => window.openEvent(deepEvent), 40);
+  }
 })();
